@@ -1,0 +1,50 @@
+[
+  {
+    "id": "case_01",
+    "category": "normal",
+    "input_notes": "Daily standup - Monday Nov 11\n\nAttendees: Priya, Marcus, Jess, Tom\n\nPriya: Finished the auth refactor, will push to staging today. Marcus needs to review the PR by Wednesday EOD. Jess is blocked on the design mockups \u2014 Tom agreed to send her the Figma link by noon today. I'll write up the release notes and have them ready by Thursday. Tom also mentioned he needs to update the on-call rotation doc before Friday's deployment.",
+    "raw_response": "Here are the action items from the meeting notes:\n\n*   **Priya:**\n    *   Push auth refactor to staging (today, Nov 11).\n    *   Write up release notes (by Thursday, Nov 14).\n*   **Marcus:**\n    *   Review auth refactor PR (by Wednesday EOD, Nov 13).\n*   **Tom:**\n    *   Send Figma link to Jess (by noon today, Nov 11).\n    *   Update on-call rotation doc (before Friday's deployment, Nov 15).",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "case_02",
+    "category": "normal",
+    "input_notes": "Q4 Planning Sync \u2014 Nov 12\nAttendees: Dana (PM), Raj (Eng Lead), Keiko (Design), Sam (Marketing), Leo (Finance)\n\nWe aligned on the Q4 roadmap priorities. Dana will finalize the OKR doc and share it with the group by November 18. Raj's team needs to complete the API migration before the holiday freeze \u2014 target is December 6. Keiko will set up a design review session for the new onboarding flow sometime next week. Sam committed to drafting the launch blog post by November 22 so legal has time to review. Leo needs to run the updated revenue projections and get them to Dana before the board meeting on November 25. Dana also said she'd schedule a follow-up with the sales team once the pricing page is live.",
+    "raw_response": "Here are the action items from the meeting notes:\n\n*   **Dana:**\n    *   Finalize the OKR doc and share it with the group by November 18.\n    *   Schedule a follow-up with the sales team once the pricing page is live.\n*   **Raj's Team:**\n    *   Complete the API migration by December 6.\n*   **Keiko:**\n    *   Set up a design review session for the new onboarding flow sometime next week.\n*   **Sam:**\n    *   Draft the launch blog post by November 22.\n*   **Leo:**\n    *   Run the updated revenue projections and get them to Dana before November 25.",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "case_03",
+    "category": "edge",
+    "input_notes": "Quick sync w/ Carlos. He said he'll handle the vendor renewal and get it signed by end of month.",
+    "raw_response": "*   **Carlos:** Handle vendor renewal and get it signed by end of month.",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "case_04",
+    "category": "edge",
+    "input_notes": "Team retrospective - Sprint 22\n\nWhat went well: The new deployment pipeline saved us a ton of time. Team communication has improved since we started using Slack threads. The docs sprint in week 2 was appreciated by everyone.\n\nWhat didn't go well: We underestimated the complexity of the payment integration. The staging environment was flaky for most of the sprint, which slowed down QA. Some tickets weren't groomed well enough before sprint start.\n\nGeneral discussion: We talked about whether to move to two-week sprints going forward. No decision made. Morale seems high overall. The team wants more async time and fewer interruptions during deep work hours.",
+    "raw_response": "Here are the action items from the meeting notes:\n\n1.  **Review estimation process for complex integrations:** Address the underestimation issue, particularly for areas like payment integration.\n2.  **Investigate and stabilize the staging environment:** Resolve the flakiness to prevent further slowdowns for QA.\n3.  **Improve ticket grooming process:** Ensure tickets are better defined and ready before the sprint starts.\n4.  **Schedule follow-up to decide on two-week sprints:** Make a definitive decision about sprint length.\n5.  **Implement strategies for more async time and fewer interruptions:** Discuss and establish ways to support deep work hours.",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "case_05",
+    "category": "failure-likely",
+    "input_notes": "Vendor review call notes\n\nWe talked through the Q3 performance issues with the current vendor. There were a lot of concerns raised about SLA breaches. Someone should probably follow up with them and get a formal response. The contract situation is also a bit murky \u2014 we really need to figure out the budget and what options we have before renewing. It came up that maybe we should get a second vendor quote for comparison. Legal should probably be looped in at some point about the contract terms. Nobody was explicitly assigned anything but the general feeling was that these things need to get done soon.",
+    "raw_response": "Here are the action items extracted from the meeting notes:\n\n1.  **Follow up with the current vendor** to get a formal response regarding Q3 performance issues and SLA breaches. (Owner: TBD)\n2.  **Determine the budget** for the vendor contract and identify renewal options. (Owner: TBD)\n3.  **Obtain a quote from a second vendor** for comparison purposes. (Owner: TBD)\n4.  **Consult with Legal** regarding the contract terms. (Owner: TBD)",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  },
+  {
+    "id": "case_06",
+    "category": "failure-likely",
+    "input_notes": "Product launch readiness meeting - Nov 14\n\nAttendees: Mia (PM), Dev (Eng), Soph (QA), Aria (Marketing)\n\nMia needs to finalize the launch checklist ASAP. Dev said the last two bugs should be fixed next week or maybe the week after depending on complexity. Soph will run regression testing \u2014 she'll start once Dev is done, which should be before launch. Aria needs to have all marketing assets ready before launch. The launch date itself is TBD but the team is targeting 'sometime in Q4' or 'maybe early Q5 if things slip'. Mia will send a status update to leadership before launch.",
+    "raw_response": "Here are the action items from the meeting notes:\n\n*   **Mia:** Finalize the launch checklist. (Due: ASAP)\n*   **Dev:** Fix the last two bugs. (Due: Next week or the week after)\n*   **Soph:** Run regression testing. (Notes: To start once Dev is done, before launch)\n*   **Aria:** Have all marketing assets ready. (Due: Before launch)\n*   **Mia:** Send a status update to leadership. (Due: Before launch)",
+    "parsed_action_items": null,
+    "error": "JSON parse error: Expecting value: line 1 column 1 (char 0)"
+  }
+]
