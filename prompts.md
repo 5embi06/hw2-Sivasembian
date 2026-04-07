@@ -59,17 +59,18 @@ Example output:
 
 **What improved (by case):**
 
-- **case_01, 02, 03**: All three now return valid, parseable JSON with correct owners, tasks, and deadlines. Parse success went from 0/6 to most cases.
-- **case_04**: The model now correctly returns `[]` — no hallucinated action items from the retro discussion.
-- **case_05**: Owners are now properly `"unassigned"` rather than "TBD" in prose.
-- **case_06**: Action items are correctly extracted; however, vague deadlines like "ASAP" and "Next week or the week after" are still reproduced verbatim — not flagged.
+- **case_01**: All 4 action items extracted correctly as valid JSON — Marcus, Tom, Priya, Tom with proper owners and deadlines. Zero parse errors.
+- **case_02**: All 6 items correct. Owner correctly listed as "Raj" (not "Raj's team"). All deadlines accurate. Parse successful.
+- **case_03**: Single item correctly extracted — Carlos, vendor renewal, "end of month". No hallucination.
+- **case_04**: Returns `[]` — the "genuine commitments" rule successfully suppressed all hallucinated retro tasks that plagued v0.
+- **case_06**: 4 of 5 items correctly extracted. Vague deadlines ("ASAP", "before launch") preserved as strings per output.
 
 **What's still broken:**
 
-- No confidence scoring — a clearly stated item (case_01) looks identical to an ambiguous inferred item (case_05).
-- No `needs_review` flag — ambiguous ownership and vague deadlines are silently included without warning.
-- Vague deadlines like "ASAP" or "before launch" still pass through without any indication they need human interpretation.
-- Implicit asks (case_05: "we really need to figure out the budget situation") may still be partially extracted without flagging that the task is vague and unassigned.
+- **case_05 over-applied the no-hallucination rule and returned `[]`.** The notes explicitly say "Nobody was explicitly assigned anything" which the model used as a reason to return nothing. But there ARE real implicit asks (follow up with vendor, get second quote, loop in legal) that should be surfaced — just with low confidence and flagged for review. The model chose silence over ambiguity, which is the wrong trade-off for this use case.
+- **case_06 dropped Dev's action item.** "The last two bugs should be fixed next week or maybe the week after" was not extracted — likely because the deadline was too uncertain. This is a false negative on a real commitment.
+- No confidence scoring — case_01's clear items look identical in structure to case_06's vague ones.
+- No `needs_review` flag — "ASAP" and "before launch" deadlines silently pass through with no machine-detectable signal that a human needs to interpret them.
 
 ---
 

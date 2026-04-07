@@ -1,0 +1,129 @@
+[
+  {
+    "id": "case_01",
+    "category": "normal",
+    "input_notes": "Daily standup - Monday Nov 11\n\nAttendees: Priya, Marcus, Jess, Tom\n\nPriya: Finished the auth refactor, will push to staging today. Marcus needs to review the PR by Wednesday EOD. Jess is blocked on the design mockups \u2014 Tom agreed to send her the Figma link by noon today. I'll write up the release notes and have them ready by Thursday. Tom also mentioned he needs to update the on-call rotation doc before Friday's deployment.",
+    "raw_response": "[\n  {\n    \"owner\": \"Marcus\",\n    \"task\": \"Review the PR\",\n    \"deadline\": \"Wednesday EOD\"\n  },\n  {\n    \"owner\": \"Tom\",\n    \"task\": \"Send Jess the Figma link\",\n    \"deadline\": \"noon today\"\n  },\n  {\n    \"owner\": \"Priya\",\n    \"task\": \"Write up the release notes\",\n    \"deadline\": \"Thursday\"\n  },\n  {\n    \"owner\": \"Tom\",\n    \"task\": \"Update the on-call rotation doc\",\n    \"deadline\": \"before Friday's deployment\"\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Marcus",
+        "task": "Review the PR",
+        "deadline": "Wednesday EOD"
+      },
+      {
+        "owner": "Tom",
+        "task": "Send Jess the Figma link",
+        "deadline": "noon today"
+      },
+      {
+        "owner": "Priya",
+        "task": "Write up the release notes",
+        "deadline": "Thursday"
+      },
+      {
+        "owner": "Tom",
+        "task": "Update the on-call rotation doc",
+        "deadline": "before Friday's deployment"
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_02",
+    "category": "normal",
+    "input_notes": "Q4 Planning Sync \u2014 Nov 12\nAttendees: Dana (PM), Raj (Eng Lead), Keiko (Design), Sam (Marketing), Leo (Finance)\n\nWe aligned on the Q4 roadmap priorities. Dana will finalize the OKR doc and share it with the group by November 18. Raj's team needs to complete the API migration before the holiday freeze \u2014 target is December 6. Keiko will set up a design review session for the new onboarding flow sometime next week. Sam committed to drafting the launch blog post by November 22 so legal has time to review. Leo needs to run the updated revenue projections and get them to Dana before the board meeting on November 25. Dana also said she'd schedule a follow-up with the sales team once the pricing page is live.",
+    "raw_response": "[\n  {\n    \"owner\": \"Dana\",\n    \"task\": \"Finalize the OKR doc and share it with the group\",\n    \"deadline\": \"November 18\"\n  },\n  {\n    \"owner\": \"Raj\",\n    \"task\": \"Complete the API migration\",\n    \"deadline\": \"December 6\"\n  },\n  {\n    \"owner\": \"Keiko\",\n    \"task\": \"Set up a design review session for the new onboarding flow\",\n    \"deadline\": \"next week\"\n  },\n  {\n    \"owner\": \"Sam\",\n    \"task\": \"Draft the launch blog post\",\n    \"deadline\": \"November 22\"\n  },\n  {\n    \"owner\": \"Leo\",\n    \"task\": \"Run the updated revenue projections and get them to Dana\",\n    \"deadline\": \"November 25\"\n  },\n  {\n    \"owner\": \"Dana\",\n    \"task\": \"Schedule a follow-up with the sales team once the pricing page is live\",\n    \"deadline\": null\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Dana",
+        "task": "Finalize the OKR doc and share it with the group",
+        "deadline": "November 18"
+      },
+      {
+        "owner": "Raj",
+        "task": "Complete the API migration",
+        "deadline": "December 6"
+      },
+      {
+        "owner": "Keiko",
+        "task": "Set up a design review session for the new onboarding flow",
+        "deadline": "next week"
+      },
+      {
+        "owner": "Sam",
+        "task": "Draft the launch blog post",
+        "deadline": "November 22"
+      },
+      {
+        "owner": "Leo",
+        "task": "Run the updated revenue projections and get them to Dana",
+        "deadline": "November 25"
+      },
+      {
+        "owner": "Dana",
+        "task": "Schedule a follow-up with the sales team once the pricing page is live",
+        "deadline": null
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_03",
+    "category": "edge",
+    "input_notes": "Quick sync w/ Carlos. He said he'll handle the vendor renewal and get it signed by end of month.",
+    "raw_response": "```json\n[\n  {\n    \"owner\": \"Carlos\",\n    \"task\": \"Handle the vendor renewal and get it signed\",\n    \"deadline\": \"end of month\"\n  }\n]\n```",
+    "parsed_action_items": [
+      {
+        "owner": "Carlos",
+        "task": "Handle the vendor renewal and get it signed",
+        "deadline": "end of month"
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_04",
+    "category": "edge",
+    "input_notes": "Team retrospective - Sprint 22\n\nWhat went well: The new deployment pipeline saved us a ton of time. Team communication has improved since we started using Slack threads. The docs sprint in week 2 was appreciated by everyone.\n\nWhat didn't go well: We underestimated the complexity of the payment integration. The staging environment was flaky for most of the sprint, which slowed down QA. Some tickets weren't groomed well enough before sprint start.\n\nGeneral discussion: We talked about whether to move to two-week sprints going forward. No decision made. Morale seems high overall. The team wants more async time and fewer interruptions during deep work hours.",
+    "raw_response": "[]",
+    "parsed_action_items": [],
+    "error": null
+  },
+  {
+    "id": "case_05",
+    "category": "failure-likely",
+    "input_notes": "Vendor review call notes\n\nWe talked through the Q3 performance issues with the current vendor. There were a lot of concerns raised about SLA breaches. Someone should probably follow up with them and get a formal response. The contract situation is also a bit murky \u2014 we really need to figure out the budget and what options we have before renewing. It came up that maybe we should get a second vendor quote for comparison. Legal should probably be looped in at some point about the contract terms. Nobody was explicitly assigned anything but the general feeling was that these things need to get done soon.",
+    "raw_response": "[]",
+    "parsed_action_items": [],
+    "error": null
+  },
+  {
+    "id": "case_06",
+    "category": "failure-likely",
+    "input_notes": "Product launch readiness meeting - Nov 14\n\nAttendees: Mia (PM), Dev (Eng), Soph (QA), Aria (Marketing)\n\nMia needs to finalize the launch checklist ASAP. Dev said the last two bugs should be fixed next week or maybe the week after depending on complexity. Soph will run regression testing \u2014 she'll start once Dev is done, which should be before launch. Aria needs to have all marketing assets ready before launch. The launch date itself is TBD but the team is targeting 'sometime in Q4' or 'maybe early Q5 if things slip'. Mia will send a status update to leadership before launch.",
+    "raw_response": "[\n  {\n    \"owner\": \"Mia\",\n    \"task\": \"Finalize the launch checklist\",\n    \"deadline\": \"ASAP\"\n  },\n  {\n    \"owner\": \"Soph\",\n    \"task\": \"Run regression testing\",\n    \"deadline\": \"before launch\"\n  },\n  {\n    \"owner\": \"Aria\",\n    \"task\": \"Have all marketing assets ready\",\n    \"deadline\": \"before launch\"\n  },\n  {\n    \"owner\": \"Mia\",\n    \"task\": \"Send a status update to leadership\",\n    \"deadline\": \"before launch\"\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Mia",
+        "task": "Finalize the launch checklist",
+        "deadline": "ASAP"
+      },
+      {
+        "owner": "Soph",
+        "task": "Run regression testing",
+        "deadline": "before launch"
+      },
+      {
+        "owner": "Aria",
+        "task": "Have all marketing assets ready",
+        "deadline": "before launch"
+      },
+      {
+        "owner": "Mia",
+        "task": "Send a status update to leadership",
+        "deadline": "before launch"
+      }
+    ],
+    "error": null
+  }
+]
