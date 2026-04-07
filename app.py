@@ -4,9 +4,12 @@ import os
 import re
 import sys
 
-import google.generativeai as genai
+from google import genai
+from google.genai import types
 
 from prompts import get_prompt_v0, get_prompt_v1, get_prompt_v2
+
+MODEL = "gemini-2.5-flash"  # gemini-2.0-flash deprecated for new API keys; 2.5-flash is the current successor
 
 PROMPT_FUNCS = {
     "v0": get_prompt_v0,
@@ -33,7 +36,7 @@ def extract_json(text: str):
     return json.loads(text)
 
 
-def run_case(model, case: dict) -> dict:
+def run_case(client, system_prompt: str, case: dict) -> dict:
     case_id = case["id"]
     print(f"  Running {case_id} ({case['category']})...", end=" ", flush=True)
     result = {
@@ -45,14 +48,20 @@ def run_case(model, case: dict) -> dict:
         "error": None,
     }
     try:
-        response = model.generate_content(case["input_notes"])
+        response = client.models.generate_content(
+            model=MODEL,
+            contents=case["input_notes"],
+            config=types.GenerateContentConfig(
+                system_instruction=system_prompt,
+            ),
+        )
         raw = response.text
         result["raw_response"] = raw
         result["parsed_action_items"] = extract_json(raw)
         print("OK")
     except json.JSONDecodeError as e:
         result["error"] = f"JSON parse error: {e}"
-        print(f"PARSE FAIL")
+        print("PARSE FAIL")
     except Exception as e:
         result["error"] = str(e)
         print(f"ERROR: {e}")
@@ -64,7 +73,8 @@ def main():
     parser.add_argument("--input", default="eval_set.json", help="Path to eval set JSON file")
     parser.add_argument("--prompt-version", default="v2", choices=["v0", "v1", "v2"],
                         help="Prompt version to use")
-    parser.add_argument("--output", default=None, help="Path for output JSON (default: outputs/results_<version>.json)")
+    parser.add_argument("--output", default=None,
+                        help="Path for output JSON (default: outputs/results_<version>.json)")
     args = parser.parse_args()
 
     output_path = args.output or f"outputs/results_{args.prompt_version}.json"
@@ -79,16 +89,16 @@ def main():
         print("Error: GEMINI_API_KEY environment variable not set.", file=sys.stderr)
         sys.exit(1)
 
-    genai.configure(api_key=api_key)
+    client = genai.Client(api_key=api_key)
     system_prompt = get_system_prompt(args.prompt_version)
-    model = genai.GenerativeModel("gemini-2.0-flash", system_instruction=system_prompt)
 
     print(f"\nRunning eval set with prompt version: {args.prompt_version}")
+    print(f"Model: {MODEL}")
     print(f"Cases: {len(eval_set)}\n")
 
     results = []
     for case in eval_set:
-        result = run_case(model, case)
+        result = run_case(client, system_prompt, case)
         results.append(result)
 
     # Save results
