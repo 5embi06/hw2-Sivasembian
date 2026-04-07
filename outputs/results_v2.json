@@ -1,0 +1,210 @@
+[
+  {
+    "id": "case_01",
+    "category": "normal",
+    "input_notes": "Daily standup - Monday Nov 11\n\nAttendees: Priya, Marcus, Jess, Tom\n\nPriya: Finished the auth refactor, will push to staging today. Marcus needs to review the PR by Wednesday EOD. Jess is blocked on the design mockups \u2014 Tom agreed to send her the Figma link by noon today. I'll write up the release notes and have them ready by Thursday. Tom also mentioned he needs to update the on-call rotation doc before Friday's deployment.",
+    "raw_response": "[\n  {\n    \"owner\": \"Priya\",\n    \"task\": \"push auth refactor to staging\",\n    \"deadline\": \"today\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Marcus\",\n    \"task\": \"review the PR\",\n    \"deadline\": \"Wednesday EOD\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Tom\",\n    \"task\": \"send Jess the Figma link\",\n    \"deadline\": \"noon today\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Priya\",\n    \"task\": \"write up the release notes\",\n    \"deadline\": \"Thursday\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Tom\",\n    \"task\": \"update the on-call rotation doc\",\n    \"deadline\": \"before Friday's deployment\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Priya",
+        "task": "push auth refactor to staging",
+        "deadline": "today",
+        "confidence": 0.95,
+        "needs_review": false
+      },
+      {
+        "owner": "Marcus",
+        "task": "review the PR",
+        "deadline": "Wednesday EOD",
+        "confidence": 0.95,
+        "needs_review": false
+      },
+      {
+        "owner": "Tom",
+        "task": "send Jess the Figma link",
+        "deadline": "noon today",
+        "confidence": 0.95,
+        "needs_review": false
+      },
+      {
+        "owner": "Priya",
+        "task": "write up the release notes",
+        "deadline": "Thursday",
+        "confidence": 0.95,
+        "needs_review": false
+      },
+      {
+        "owner": "Tom",
+        "task": "update the on-call rotation doc",
+        "deadline": "before Friday's deployment",
+        "confidence": 0.95,
+        "needs_review": false
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_02",
+    "category": "normal",
+    "input_notes": "Q4 Planning Sync \u2014 Nov 12\nAttendees: Dana (PM), Raj (Eng Lead), Keiko (Design), Sam (Marketing), Leo (Finance)\n\nWe aligned on the Q4 roadmap priorities. Dana will finalize the OKR doc and share it with the group by November 18. Raj's team needs to complete the API migration before the holiday freeze \u2014 target is December 6. Keiko will set up a design review session for the new onboarding flow sometime next week. Sam committed to drafting the launch blog post by November 22 so legal has time to review. Leo needs to run the updated revenue projections and get them to Dana before the board meeting on November 25. Dana also said she'd schedule a follow-up with the sales team once the pricing page is live.",
+    "raw_response": "[\n  {\n    \"owner\": \"Dana\",\n    \"task\": \"Finalize the OKR doc and share it with the group\",\n    \"deadline\": \"November 18\",\n    \"confidence\": 1.0,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Raj\",\n    \"task\": \"Complete the API migration\",\n    \"deadline\": \"December 6\",\n    \"confidence\": 1.0,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Keiko\",\n    \"task\": \"Set up a design review session for the new onboarding flow\",\n    \"deadline\": \"sometime next week\",\n    \"confidence\": 0.8,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"Sam\",\n    \"task\": \"Draft the launch blog post\",\n    \"deadline\": \"November 22\",\n    \"confidence\": 1.0,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Leo\",\n    \"task\": \"Run the updated revenue projections and get them to Dana\",\n    \"deadline\": \"before the board meeting on November 25\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  },\n  {\n    \"owner\": \"Dana\",\n    \"task\": \"Schedule a follow-up with the sales team\",\n    \"deadline\": \"once the pricing page is live\",\n    \"confidence\": 0.75,\n    \"needs_review\": true\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Dana",
+        "task": "Finalize the OKR doc and share it with the group",
+        "deadline": "November 18",
+        "confidence": 1.0,
+        "needs_review": false
+      },
+      {
+        "owner": "Raj",
+        "task": "Complete the API migration",
+        "deadline": "December 6",
+        "confidence": 1.0,
+        "needs_review": false
+      },
+      {
+        "owner": "Keiko",
+        "task": "Set up a design review session for the new onboarding flow",
+        "deadline": "sometime next week",
+        "confidence": 0.8,
+        "needs_review": true
+      },
+      {
+        "owner": "Sam",
+        "task": "Draft the launch blog post",
+        "deadline": "November 22",
+        "confidence": 1.0,
+        "needs_review": false
+      },
+      {
+        "owner": "Leo",
+        "task": "Run the updated revenue projections and get them to Dana",
+        "deadline": "before the board meeting on November 25",
+        "confidence": 0.95,
+        "needs_review": false
+      },
+      {
+        "owner": "Dana",
+        "task": "Schedule a follow-up with the sales team",
+        "deadline": "once the pricing page is live",
+        "confidence": 0.75,
+        "needs_review": true
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_03",
+    "category": "edge",
+    "input_notes": "Quick sync w/ Carlos. He said he'll handle the vendor renewal and get it signed by end of month.",
+    "raw_response": "```json\n[\n  {\n    \"owner\": \"Carlos\",\n    \"task\": \"Handle the vendor renewal and get it signed\",\n    \"deadline\": \"end of month\",\n    \"confidence\": 0.95,\n    \"needs_review\": false\n  }\n]\n```",
+    "parsed_action_items": [
+      {
+        "owner": "Carlos",
+        "task": "Handle the vendor renewal and get it signed",
+        "deadline": "end of month",
+        "confidence": 0.95,
+        "needs_review": false
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_04",
+    "category": "edge",
+    "input_notes": "Team retrospective - Sprint 22\n\nWhat went well: The new deployment pipeline saved us a ton of time. Team communication has improved since we started using Slack threads. The docs sprint in week 2 was appreciated by everyone.\n\nWhat didn't go well: We underestimated the complexity of the payment integration. The staging environment was flaky for most of the sprint, which slowed down QA. Some tickets weren't groomed well enough before sprint start.\n\nGeneral discussion: We talked about whether to move to two-week sprints going forward. No decision made. Morale seems high overall. The team wants more async time and fewer interruptions during deep work hours.",
+    "raw_response": "[\n  {\n    \"owner\": \"unassigned\",\n    \"task\": \"Figure out how to provide more async time and fewer interruptions during deep work hours for the team\",\n    \"deadline\": null,\n    \"confidence\": 0.4,\n    \"needs_review\": true\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "unassigned",
+        "task": "Figure out how to provide more async time and fewer interruptions during deep work hours for the team",
+        "deadline": null,
+        "confidence": 0.4,
+        "needs_review": true
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_05",
+    "category": "failure-likely",
+    "input_notes": "Vendor review call notes\n\nWe talked through the Q3 performance issues with the current vendor. There were a lot of concerns raised about SLA breaches. Someone should probably follow up with them and get a formal response. The contract situation is also a bit murky \u2014 we really need to figure out the budget and what options we have before renewing. It came up that maybe we should get a second vendor quote for comparison. Legal should probably be looped in at some point about the contract terms. Nobody was explicitly assigned anything but the general feeling was that these things need to get done soon.",
+    "raw_response": "[\n  {\n    \"owner\": \"unassigned\",\n    \"task\": \"Follow up with the current vendor and get a formal response regarding Q3 performance issues and SLA breaches.\",\n    \"deadline\": \"soon\",\n    \"confidence\": 0.5,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"unassigned\",\n    \"task\": \"Figure out the budget and what options we have for vendor renewal.\",\n    \"deadline\": \"before renewing\",\n    \"confidence\": 0.6,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"unassigned\",\n    \"task\": \"Get a second vendor quote for comparison.\",\n    \"deadline\": null,\n    \"confidence\": 0.4,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"unassigned\",\n    \"task\": \"Loop in Legal about the contract terms.\",\n    \"deadline\": \"at some point\",\n    \"confidence\": 0.5,\n    \"needs_review\": true\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "unassigned",
+        "task": "Follow up with the current vendor and get a formal response regarding Q3 performance issues and SLA breaches.",
+        "deadline": "soon",
+        "confidence": 0.5,
+        "needs_review": true
+      },
+      {
+        "owner": "unassigned",
+        "task": "Figure out the budget and what options we have for vendor renewal.",
+        "deadline": "before renewing",
+        "confidence": 0.6,
+        "needs_review": true
+      },
+      {
+        "owner": "unassigned",
+        "task": "Get a second vendor quote for comparison.",
+        "deadline": null,
+        "confidence": 0.4,
+        "needs_review": true
+      },
+      {
+        "owner": "unassigned",
+        "task": "Loop in Legal about the contract terms.",
+        "deadline": "at some point",
+        "confidence": 0.5,
+        "needs_review": true
+      }
+    ],
+    "error": null
+  },
+  {
+    "id": "case_06",
+    "category": "failure-likely",
+    "input_notes": "Product launch readiness meeting - Nov 14\n\nAttendees: Mia (PM), Dev (Eng), Soph (QA), Aria (Marketing)\n\nMia needs to finalize the launch checklist ASAP. Dev said the last two bugs should be fixed next week or maybe the week after depending on complexity. Soph will run regression testing \u2014 she'll start once Dev is done, which should be before launch. Aria needs to have all marketing assets ready before launch. The launch date itself is TBD but the team is targeting 'sometime in Q4' or 'maybe early Q5 if things slip'. Mia will send a status update to leadership before launch.",
+    "raw_response": "[\n  {\n    \"owner\": \"Mia\",\n    \"task\": \"finalize the launch checklist\",\n    \"deadline\": \"ASAP\",\n    \"confidence\": 0.9,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"Dev\",\n    \"task\": \"fix the last two bugs\",\n    \"deadline\": \"next week or maybe the week after depending on complexity\",\n    \"confidence\": 0.8,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"Soph\",\n    \"task\": \"run regression testing\",\n    \"deadline\": \"before launch\",\n    \"confidence\": 0.85,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"Aria\",\n    \"task\": \"have all marketing assets ready\",\n    \"deadline\": \"before launch\",\n    \"confidence\": 0.85,\n    \"needs_review\": true\n  },\n  {\n    \"owner\": \"Mia\",\n    \"task\": \"send a status update to leadership\",\n    \"deadline\": \"before launch\",\n    \"confidence\": 0.85,\n    \"needs_review\": true\n  }\n]",
+    "parsed_action_items": [
+      {
+        "owner": "Mia",
+        "task": "finalize the launch checklist",
+        "deadline": "ASAP",
+        "confidence": 0.9,
+        "needs_review": true
+      },
+      {
+        "owner": "Dev",
+        "task": "fix the last two bugs",
+        "deadline": "next week or maybe the week after depending on complexity",
+        "confidence": 0.8,
+        "needs_review": true
+      },
+      {
+        "owner": "Soph",
+        "task": "run regression testing",
+        "deadline": "before launch",
+        "confidence": 0.85,
+        "needs_review": true
+      },
+      {
+        "owner": "Aria",
+        "task": "have all marketing assets ready",
+        "deadline": "before launch",
+        "confidence": 0.85,
+        "needs_review": true
+      },
+      {
+        "owner": "Mia",
+        "task": "send a status update to leadership",
+        "deadline": "before launch",
+        "confidence": 0.85,
+        "needs_review": true
+      }
+    ],
+    "error": null
+  }
+]
