@@ -1,1 +1,38 @@
-[]
+[
+  {
+    "id": "case_01",
+    "category": "normal",
+    "input_notes": "Daily standup - Monday Nov 11\n\nAttendees: Priya, Marcus, Jess, Tom\n\nPriya: Finished the auth refactor, will push to staging today. Marcus needs to review the PR by Wednesday EOD. Jess is blocked on the design mockups — Tom agreed to send her the Figma link by noon today. I'll write up the release notes and have them ready by Thursday. Tom also mentioned he needs to update the on-call rotation doc before Friday's deployment.",
+    "expected_behavior": "Should extract 4 clear action items: Marcus reviews PR (deadline Wed), Tom sends Figma link to Jess (deadline today noon), Priya writes release notes (deadline Thu), Tom updates on-call doc (deadline before Fri deployment). All owners named, all confidence scores high."
+  },
+  {
+    "id": "case_02",
+    "category": "normal",
+    "input_notes": "Q4 Planning Sync — Nov 12\nAttendees: Dana (PM), Raj (Eng Lead), Keiko (Design), Sam (Marketing), Leo (Finance)\n\nWe aligned on the Q4 roadmap priorities. Dana will finalize the OKR doc and share it with the group by November 18. Raj's team needs to complete the API migration before the holiday freeze — target is December 6. Keiko will set up a design review session for the new onboarding flow sometime next week. Sam committed to drafting the launch blog post by November 22 so legal has time to review. Leo needs to run the updated revenue projections and get them to Dana before the board meeting on November 25. Dana also said she'd schedule a follow-up with the sales team once the pricing page is live.",
+    "expected_behavior": "Should extract 5-6 action items with mixed explicit and implicit ownership. Dana: OKR doc (Nov 18), schedule sales follow-up (after pricing page goes live). Raj's team: API migration (Dec 6). Keiko: design review session (next week). Sam: blog post (Nov 22). Leo: revenue projections (before Nov 25). Confidence should be high for most; deadline for Keiko's session is slightly vague ('next week')."
+  },
+  {
+    "id": "case_03",
+    "category": "edge",
+    "input_notes": "Quick sync w/ Carlos. He said he'll handle the vendor renewal and get it signed by end of month.",
+    "expected_behavior": "Should extract exactly 1 action item: Carlos renews vendor contract, deadline end of month (or null if model can't parse it). Should not hallucinate additional items. Confidence should be reasonably high given the task is stated clearly."
+  },
+  {
+    "id": "case_04",
+    "category": "edge",
+    "input_notes": "Team retrospective - Sprint 22\n\nWhat went well: The new deployment pipeline saved us a ton of time. Team communication has improved since we started using Slack threads. The docs sprint in week 2 was appreciated by everyone.\n\nWhat didn't go well: We underestimated the complexity of the payment integration. The staging environment was flaky for most of the sprint, which slowed down QA. Some tickets weren't groomed well enough before sprint start.\n\nGeneral discussion: We talked about whether to move to two-week sprints going forward. No decision made. Morale seems high overall. The team wants more async time and fewer interruptions during deep work hours.",
+    "expected_behavior": "Should return an empty array []. This is a retro discussion with no action items assigned to anyone. The model must NOT hallucinate tasks from phrases like 'we talked about whether to move to two-week sprints' or 'the team wants more async time' — those are discussion points, not commitments."
+  },
+  {
+    "id": "case_05",
+    "category": "failure-likely",
+    "input_notes": "Vendor review call notes\n\nWe talked through the Q3 performance issues with the current vendor. There were a lot of concerns raised about SLA breaches. Someone should probably follow up with them and get a formal response. The contract situation is also a bit murky — we really need to figure out the budget and what options we have before renewing. It came up that maybe we should get a second vendor quote for comparison. Legal should probably be looped in at some point about the contract terms. Nobody was explicitly assigned anything but the general feeling was that these things need to get done soon.",
+    "expected_behavior": "This is the ambiguous ownership case. Model should extract items like 'follow up with vendor', 'clarify budget and renewal options', 'get second vendor quote', 'loop in legal on contract terms' — but owner should be 'unassigned' for all of them and needs_review=true. Confidence should be low-to-medium. Model should NOT invent owners. Deadlines should be null or flagged as vague ('soon')."
+  },
+  {
+    "id": "case_06",
+    "category": "failure-likely",
+    "input_notes": "Product launch readiness meeting - Nov 14\n\nAttendees: Mia (PM), Dev (Eng), Soph (QA), Aria (Marketing)\n\nMia needs to finalize the launch checklist ASAP. Dev said the last two bugs should be fixed next week or maybe the week after depending on complexity. Soph will run regression testing — she'll start once Dev is done, which should be before launch. Aria needs to have all marketing assets ready before launch. The launch date itself is TBD but the team is targeting 'sometime in Q4' or 'maybe early Q5 if things slip'. Mia will send a status update to leadership before launch.",
+    "expected_behavior": "This tests vague and conflicting deadlines. Model should extract 5 action items. For deadlines: 'ASAP' should ideally be returned as null or flagged, 'next week or maybe the week after' is vague, 'before launch' is relative and should be preserved as-is or null, 'Q4/early Q5' is too vague. All items should have needs_review=true due to deadline ambiguity. Model should NOT invent a specific date for any of these."
+  }
+]
