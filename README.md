@@ -56,4 +56,4 @@ Options:
 
 ## Video Walkthrough
 
-Video walkthrough: [TO BE ADDED]
+Video walkthrough: https://www.loom.com/share/ea45a29028a94bacb1d4e7ad40f10557
